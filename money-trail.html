@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>My Money Trail · Pabitra Swain</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="My Money Trail · Pabitra Swain" />
+    <meta
+      property="og:description"
+      content="A daily expense tracker. No account and no server: your data stays on your device."
+    />
+    <meta
+      property="og:url"
+      content="https://pabitra-qa.github.io/money-trail.html"
+    />
+    <meta property="og:image" content="https://pabitra-qa.github.io/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="description"
+      content="A daily expense tracker. No account and no server: your data stays on your device."
+    />
+    <meta name="theme-color" content="#1d1915" />
+    <script>
+      // Apply the saved theme before first paint (default: dark) so there is no flash
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("portfolio.theme") === "light"
+            ? "light"
+            : "dark";
+      } catch (e) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="index.css?v=20261229y" />
+  </head>
+  <body data-title="My Money Trail">
+    <main>
+      <div class="wrap">
+        <header class="app-head">
+          <span class="tile"
+            ><i class="fa-solid fa-indian-rupee-sign" aria-hidden="true"></i
+          ></span>
+          <div>
+            <h2>My Money Trail</h2>
+            <p>
+              A daily expense tracker. No account and no server: your data stays
+              on your device.
+            </p>
+          </div>
+          <a
+            class="btn primary"
+            href="https://my-money-trail.pages.dev"
+            target="_blank"
+            rel="noopener"
+            >Open app
+            <i
+              class="fa-solid fa-arrow-up-right-from-square"
+              aria-hidden="true"
+            ></i
+          ></a>
+        </header>
+        <figure class="card stage">
+          <a
+            href="shots/money-dashboard-dark.webp"
+            target="_blank"
+            rel="noopener"
+            ><img
+              data-shot="money-dashboard"
+              src="shots/money-dashboard-dark.webp"
+              alt="My Money Trail: Overview screen"
+              width="1280"
+              height="800"
+          /></a>
+        </figure>
+        <div class="thumbs" data-app-name="My Money Trail">
+          <button type="button" data-view="money-dashboard" aria-pressed="true">
+            <img
+              data-shot="money-dashboard"
+              src="shots/money-dashboard-dark.webp"
+              alt=""
+              loading="lazy"
+            /><span>Overview</span>
+          </button>
+          <button
+            type="button"
+            data-view="money-transactions"
+            aria-pressed="false"
+          >
+            <img
+              data-shot="money-transactions"
+              src="shots/money-transactions-dark.webp"
+              alt=""
+              loading="lazy"
+            /><span>Transactions</span>
+          </button>
+          <button type="button" data-view="money-stats" aria-pressed="false">
+            <img
+              data-shot="money-stats"
+              src="shots/money-stats-dark.webp"
+              alt=""
+              loading="lazy"
+            /><span>Insights</span>
+          </button>
+          <button type="button" data-view="money-calendar" aria-pressed="false">
+            <img
+              data-shot="money-calendar"
+              src="shots/money-calendar-dark.webp"
+              alt=""
+              loading="lazy"
+            /><span>Calendar</span>
+          </button>
+        </div>
+        <p class="note">Screens show made-up sample data.</p>
+        <div class="grid features">
+          <article class="card">
+            <h3>Track</h3>
+            <p>Expenses, income and transfers, including repeating ones.</p>
+          </article>
+          <article class="card">
+            <h3>Plan</h3>
+            <p>Budgets and monthly or yearly reports.</p>
+          </article>
+          <article class="card">
+            <h3>Protect</h3>
+            <p>Optional app lock with a PIN or biometrics.</p>
+          </article>
+        </div>
+        <footer>
+          Pabitra Swain ·
+          <a
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pabitra.swain.work@gmail.com&amp;su=Portfolio"
+            target="_blank"
+            rel="noopener"
+            >Email</a
+          >
+          ·
+          <a
+            href="https://www.linkedin.com/in/pswain7/"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+          ·
+          <a href="https://github.com/the-sdet" target="_blank" rel="noopener"
+            >GitHub</a
+          >
+        </footer>
+      </div>
+    </main>
+    <script src="app.js?v=20261229y"></script>
+  </body>
+</html>

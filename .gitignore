@@ -1,0 +1,19 @@
+# Editor
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and log files
+~$*
+*.tmp
+*.log
+
+# Resume drafts: only resume.pdf is published
+*.docx

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>My MF Dashboard · Pabitra Swain</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="My MF Dashboard · Pabitra Swain" />
+    <meta
+      property="og:description"
+      content="A portfolio tracker for Indian mutual fund investors that runs in your browser."
+    />
+    <meta
+      property="og:url"
+      content="https://pabitra-qa.github.io/mf-dashboard.html"
+    />
+    <meta property="og:image" content="https://pabitra-qa.github.io/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="description"
+      content="A portfolio tracker for Indian mutual fund investors that runs in your browser."
+    />
+    <meta name="theme-color" content="#1d1915" />
+    <script>
+      // Apply the saved theme before first paint (default: dark) so there is no flash
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("portfolio.theme") === "light"
+            ? "light"
+            : "dark";
+      } catch (e) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="index.css?v=20261229y" />
+  </head>
+  <body data-title="My MF Dashboard">
+    <main>
+      <div class="wrap">
+        <header class="app-head">
+          <span class="tile"
+            ><i class="fa-solid fa-chart-pie" aria-hidden="true"></i
+          ></span>
+          <div>
+            <h2>My MF Dashboard</h2>
+            <p>
+              A portfolio tracker for Indian mutual fund investors that runs in
+              your browser.
+            </p>
+          </div>
+          <a
+            class="btn primary"
+            href="https://my-mf-dashboard.pages.dev/"
+            target="_blank"
+            rel="noopener"
+            >Open app
+            <i
+              class="fa-solid fa-arrow-up-right-from-square"
+              aria-hidden="true"
+            ></i
+          ></a>
+        </header>
+        <figure class="card stage">
+          <a href="shots/mf-dashboard-dark.webp" target="_blank" rel="noopener"
+            ><img
+              data-shot="mf-dashboard"
+              src="shots/mf-dashboard-dark.webp"
+              alt="My MF Dashboard: Dashboard screen"
+              width="1280"
+              height="800"
+          /></a>
+        </figure>
+        <div class="thumbs" data-app-name="My MF Dashboard">
+          <button type="button" data-view="mf-dashboard" aria-pressed="true">
+            <img
+              data-shot="mf-dashboard"
+              src="shots/mf-dashboard-dark.webp"
+              alt=""
+              loading="lazy"
+            /><span>Dashboard</span>
+          </button>
+          <button
+            type="button"
+            data-view="mf-current-holdings"
+            aria-pressed="false"
+          >
+            <img
+              data-shot="mf-current-holdings"
+              src="shots/mf-current-holdings-dark.webp"
+              alt=""
+              loading="lazy"
+            /><span>Holdings</span>
+          </button>
+          <button
+            type="button"
+            data-view="mf-tax-planning"
+            aria-pressed="false"
+          >
+            <img
+              data-shot="mf-tax-planning"
+              src="shots/mf-tax-planning-dark.webp"
+              alt=""
+              loading="lazy"
+            /><span>Tax planning</span>
+          </button>
+          <button type="button" data-view="mf-performance" aria-pressed="false">
+            <img
+              data-shot="mf-performance"
+              src="shots/mf-performance-dark.webp"
+              alt=""
+              loading="lazy"
+            /><span>Performance</span>
+          </button>
+        </div>
+        <p class="note">Screens show made-up sample data.</p>
+        <div class="grid features">
+          <article class="card">
+            <h3>Returns</h3>
+            <p>
+              Current value, gains and XIRR, compared with Nifty benchmarks.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Tax</h3>
+            <p>Capital gains, holding periods and tax planning.</p>
+          </article>
+          <article class="card">
+            <h3>Health and family</h3>
+            <p>
+              Fund overlap, a portfolio health score and a combined family view.
+            </p>
+          </article>
+        </div>
+        <footer>
+          Pabitra Swain ·
+          <a
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pabitra.swain.work@gmail.com&amp;su=Portfolio"
+            target="_blank"
+            rel="noopener"
+            >Email</a
+          >
+          ·
+          <a
+            href="https://www.linkedin.com/in/pswain7/"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+          ·
+          <a href="https://github.com/the-sdet" target="_blank" rel="noopener"
+            >GitHub</a
+          >
+        </footer>
+      </div>
+    </main>
+    <script src="app.js?v=20261229y"></script>
+  </body>
+</html>

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Apps · Pabitra Swain</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Apps · Pabitra Swain" />
+    <meta
+      property="og:description"
+      content="Apps and open source projects by Pabitra Swain."
+    />
+    <meta property="og:url" content="https://pabitra-qa.github.io/apps.html" />
+    <meta property="og:image" content="https://pabitra-qa.github.io/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="description"
+      content="Apps and open source projects by Pabitra Swain."
+    />
+    <meta name="theme-color" content="#1d1915" />
+    <script>
+      // Apply the saved theme before first paint (default: dark) so there is no flash
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("portfolio.theme") === "light"
+            ? "light"
+            : "dark";
+      } catch (e) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="index.css?v=20261229y" />
+  </head>
+  <body data-title="Apps">
+    <main>
+      <div class="wrap">
+        <h2 class="section">Apps I've built</h2>
+        <ul class="list">
+          <li>
+            <a href="mf-dashboard.html"
+              ><span class="tile"
+                ><i class="fa-solid fa-chart-pie" aria-hidden="true"></i></span
+              ><span
+                ><b>My MF Dashboard</b
+                ><small>Mutual fund tracking and analysis</small></span
+              ><i class="fa-solid fa-chevron-right" aria-hidden="true"></i
+            ></a>
+          </li>
+          <li>
+            <a href="money-trail.html"
+              ><span class="tile"
+                ><i
+                  class="fa-solid fa-indian-rupee-sign"
+                  aria-hidden="true"
+                ></i></span
+              ><span
+                ><b>My Money Trail</b
+                ><small>Expenses, income and investments</small></span
+              ><i class="fa-solid fa-chevron-right" aria-hidden="true"></i
+            ></a>
+          </li>
+          <li>
+            <a href="financial-calculator.html"
+              ><span class="tile"
+                ><i class="fa-solid fa-calculator" aria-hidden="true"></i></span
+              ><span
+                ><b>Financial Calculator</b
+                ><small>EMI, SIP, FD, tax and XIRR</small></span
+              ><i class="fa-solid fa-chevron-right" aria-hidden="true"></i
+            ></a>
+          </li>
+          <li>
+            <a href="open-source.html"
+              ><span class="tile"
+                ><i
+                  class="fa-solid fa-code-branch"
+                  aria-hidden="true"
+                ></i></span
+              ><span
+                ><b>Open Source</b><small>Test automation projects</small></span
+              ><i class="fa-solid fa-chevron-right" aria-hidden="true"></i
+            ></a>
+          </li>
+        </ul>
+        <footer>
+          Pabitra Swain ·
+          <a
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pabitra.swain.work@gmail.com&amp;su=Portfolio"
+            target="_blank"
+            rel="noopener"
+            >Email</a
+          >
+          ·
+          <a
+            href="https://www.linkedin.com/in/pswain7/"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+          ·
+          <a href="https://github.com/the-sdet" target="_blank" rel="noopener"
+            >GitHub</a
+          >
+        </footer>
+      </div>
+    </main>
+    <script src="app.js?v=20261229y"></script>
+  </body>
+</html>
