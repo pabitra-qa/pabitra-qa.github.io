@@ -7,7 +7,7 @@
   const PAGES = [
     ["index.html", "Home", "fa-house"],
     ["about.html", "About", "fa-user"],
-    ["skills.html", "Skills", "fa-layer-group"],
+    ["skills.html", "Expertise", "fa-layer-group"],
     ["professional-journey.html", "Journey", "fa-route"],
   ];
   const APPS = [

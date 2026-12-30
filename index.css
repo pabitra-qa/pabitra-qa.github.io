@@ -910,11 +910,11 @@ footer {
   background: var(--primary-soft);
   color: var(--primary);
 }
-.company b,
-.company small {
+.company button b,
+.company button small {
   display: block;
 }
-.company small {
+.company button small {
   color: var(--muted);
   font-size: 12px;
 }
@@ -1011,19 +1011,18 @@ a:hover {
   font-weight: 600;
   transition: background 0.15s;
 }
-/* text links inside sentences, lists and the footer */
-p > a,
-dd > a,
-footer a {
-  border-radius: 4px;
-  transition: background 0.15s;
-}
-.link:hover,
-.more a:hover,
-.app .open:hover,
+/* text links inside sentences, lists and the footer: a thin underline, no tint */
 p > a:hover,
 dd > a:hover,
 footer a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.link:hover,
+.more a:hover,
+.app .open:hover {
+  text-decoration: none;
   background: color-mix(in srgb, var(--primary) 15%, transparent);
 }
 .btn.primary:hover {
@@ -1131,4 +1130,9 @@ footer a:hover {
   .app-head ~ footer {
     padding-bottom: 60px;
   }
+}
+
+/* a link button that follows a sentence keeps its hover tint clear of the text */
+.oss .link {
+  margin-left: 4px;
 }
